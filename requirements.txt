@@ -1,0 +1,13 @@
+# Run the service
+fastapi>=0.115
+uvicorn[standard]>=0.30
+anthropic>=2.20          # 2.20+ needed for the "fallbacks" setting
+sentence-transformers>=3.0
+rank-bm25>=0.2.2
+numpy>=1.26
+pydantic>=2.7
+python-dotenv>=1.0
+
+# Run the tests
+pytest>=8.0
+httpx>=0.27              # used by FastAPI's TestClient

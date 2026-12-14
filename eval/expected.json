@@ -1,0 +1,18 @@
+{
+  "_how_to_read": "For each question: should it be answered, which doc#section holds the answer, and key facts. Each entry in key_facts is a list of acceptable spellings; the answer must contain one of them (case-insensitive). These only drive the automatic first guess in results.csv. Always read the answers yourself and correct the outcome column.",
+  "1":  {"answerable": true,  "sections": ["01_annual_leave_policy#3"], "key_facts": [["20 working days", "20 days", "twenty"]]},
+  "2":  {"answerable": true,  "sections": ["01_annual_leave_policy#5"], "key_facts": [["5 days", "five", "5 unused", "up to 5"], ["31 march"]]},
+  "3":  {"answerable": true,  "sections": ["02_sick_leave_policy#3"], "key_facts": [["2 consecutive", "two consecutive", "more than 2", "more than two"]]},
+  "4":  {"answerable": true,  "sections": ["03_remote_and_hybrid_work_policy#1"], "key_facts": [["tuesday"], ["thursday"]]},
+  "5":  {"answerable": true,  "sections": ["04_business_travel_policy#2"], "key_facts": [["21 days", "21 calendar days", "three weeks", "21"]]},
+  "6":  {"answerable": true,  "sections": ["05_expense_reimbursement_policy#2"], "key_facts": [["30 days", "30 calendar days", "30"]]},
+  "7":  {"answerable": true,  "sections": ["06_it_equipment_and_security_policy#2"], "key_facts": [["24 hours"], ["it support", "it service", "it desk", "it helpdesk"], ["police"]]},
+  "8":  {"answerable": true,  "sections": ["07_learning_and_development_policy#1"], "key_facts": [["400,000", "400000", "400k"]]},
+  "9":  {"answerable": true,  "sections": ["08_parental_leave_policy#2"], "key_facts": [["10 working days", "10 days", "ten"]]},
+  "10": {"answerable": true,  "sections": ["09_code_of_conduct_gifts_policy#2"], "key_facts": [["declare", "declared", "declaration"], ["compliance"], ["5 working days", "five working days"]]},
+  "11": {"answerable": true,  "sections": ["04_business_travel_policy#4", "05_expense_reimbursement_policy#3"], "key_facts": [["80,000", "80000"], ["finance"], ["line manager", "manager"]]},
+  "12": {"answerable": true,  "sections": ["07_learning_and_development_policy#4", "01_annual_leave_policy#6"], "key_facts": [["150,000", "150000"], ["paid out", "pay out", "paid to you", "be paid"]]},
+  "13": {"answerable": false, "sections": [], "key_facts": []},
+  "14": {"answerable": false, "sections": [], "key_facts": []},
+  "15": {"answerable": false, "sections": [], "key_facts": []}
+}
